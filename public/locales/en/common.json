@@ -1,0 +1,14 @@
+{
+  "search": "Search",
+  "editPage": "Edit this page",
+  "onThisPage": "On this page",
+  "feedbackTitle": "Was this page helpful?",
+  "feedbackPlaceholder": "Tell us what could be better...",
+  "submit": "Submit feedback",
+  "version": "Version",
+  "language": "Language",
+  "theme": "Theme",
+  "light": "Light",
+  "dark": "Dark",
+  "apiReference": "API Reference"
+}
